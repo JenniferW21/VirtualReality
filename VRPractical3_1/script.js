@@ -13,7 +13,7 @@ window.addEventListener("DOMContentLoaded",function() {
     carousel.rotate = false;
   })
   balloon1 = document.getElementById("balloon1"); //blue
-  balloon1.y = 5
+  balloon1.y = 5;
   balloon1.dy = -0.05;
   /* Challenge 2: Make balloon1 fall when the user clicks on the balloon. Hint: Set a "flag" to true when the user clicks on balloon1 */
   balloon1.addEventListener("click", function(){
@@ -28,7 +28,7 @@ window.addEventListener("DOMContentLoaded",function() {
   })
 
   balloon2 = document.getElementById("balloon2"); //red
-  balloon2.y = 0.5
+  balloon2.y = 0.5;
   balloon2.dy = 0.02;
   
 
@@ -48,7 +48,7 @@ function loop(){
   //Challenge 5: Add a decision that checks for the flag on balloon2.  If the flag is true, make balloon2 fly up. Hint: Look at the HTML to find out the original x and z coordinates.
   if(balloon2.fly){
     balloon2.y += balloon2.dy;
-    balloon2.setAttribute("position",{x:4, y:balloon2.y, z: 1});
+    balloon2.setAttribute("position",{x:-2, y:balloon2.y, z: 0});
   }
   
   window.requestAnimationFrame( loop );
